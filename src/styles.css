@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji'; background: #f7f7fb; }
+.container { max-width: 900px; margin: 0 auto; padding: 24px; }
+.card { background: #fff; border-radius: 12px; padding: 20px; box-shadow: 0 4px 16px rgba(0,0,0,0.08); }
+input, button, select { padding: 10px 12px; border-radius: 8px; border: 1px solid #ccc; }
+input { width: 100%; }
+button { cursor: pointer; border: none; background: #4f46e5; color: white; font-weight: 600; }
+button.ghost { background: #e5e7eb; color: #111827; }
+h1, h2, h3 { margin: 0 0 12px; }
+nav a { margin-right: 12px; text-decoration: none; color: #111827; font-weight: 600; }
+nav a.active { color: #4f46e5; }
+.table { width: 100%; border-collapse: collapse; }
+.table th, .table td { text-align: left; padding: 10px; border-bottom: 1px solid #eee; }
+.flex { display: flex; gap: 12px; align-items: center; }
+.mt-2 { margin-top: 8px; }
+.mt-3 { margin-top: 12px; }
+.mt-4 { margin-top: 16px; }
+.mt-6 { margin-top: 24px; }
